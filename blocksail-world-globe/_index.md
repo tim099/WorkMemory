@@ -14,8 +14,10 @@
 ## pitfall
 - **pitfall_bathy-index-splice-edits-mask** — 拼等深線索引：自己的部分還有 edits 一筆、mask 一圈
 - **pitfall_chunk-new-segment** — 海圖塊加新段：段 4 解碼讀過頭、包舊 chunks.js 的坑、快取指紋
+- **pitfall_dateline-seam-layers** — 換日線接縫的六層與量法（切口在線上＋世界副本）
 - **pitfall_full-reextract-memory** — 整份重抽：4,899 張圖磚的資料夾、兩小時、地中海那一框將近 20 GB（機器忙會 OOM）
 - **pitfall_globe-save-ui-pitfalls** — 地球儀存讀檔與面板：同一物件比不出改動、details 收起還量得到高度、橫捲軸、進城按鍵太早
+- **pitfall_greenland-ne-misdrawn** — NE 10m 在格陵蘭把峽灣畫偏 ⇒ 海岸照 ETOPO 2022 重畫的坑
 - **pitfall_harbour-lines-far-interp** — 港口改線會讓幾公里外的海底跟著變深
 - **pitfall_livorno-1666-shore-redo** — 利佛諾的岸照 1666 年重做：keep、--clip、還沒延伸的海底
 - **pitfall_med-fine-extraction** — 地中海細區：疊兩套等高線、窄水道被封、原始圖磚在哪
