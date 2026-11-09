@@ -27,6 +27,7 @@
 - **knowhow_headless-async-audio-lab** — 無頭驗非同步結果：DevTools 等 Promise、__game 要 debug=1、環境音量 RMS
 - **knowhow_headless-game-measure** — Blockside 無頭量測：?debug=1、run 與 live 的差別、閉包函式的 hook
 - **knowhow_helm-torque-reads** — 操舵力矩讀舵的哪幾格：份量與還剩幾成，不讀舵面大小、max_deg
+- **knowhow_iframe-fouc-head-filter** — Blockside 嵌入 iframe 載入時序與 FOUC 主選單閃現排除
 - **knowhow_input-controllers** — 控制器 71_ctrl.js 與輸入對拍腳本
 - **knowhow_lineclear-relative** — 讓開砲線要看相對砲線的速度（射手與目標內插）
 - **knowhow_maelstrom-1022-helm-takeover** — 大漩渦 10-22：接管航行表、電腦的邊緣、眼往下拖、漏斗裡的雨  ↔ constitution-broadside/knowhow_maelstrom-architecture
@@ -87,6 +88,7 @@
 - **pitfall_stale-vxk-cache** — _cache 的 .vxk 落後 ⇒ 成品默默換成舊船；反向對照要拿「上一版提交的成品」比  ↔ pitfall_ui-hud-relayout-traps
 - **pitfall_stutter-measurement-traps** — 量卡頓的三個假象：拿掉上限、取樣器開始、城鎮模式的海域窗不跟鏡頭
 - **pitfall_taskkill-chrome-too-broad** — 停無頭 Chrome 不要照程式名殺 —— 照 profile 路徑篩
+- **pitfall_town-skeleton-kit-wall-crash** — 城鎮骨架模型組建了晚到的城的牆 ⇒ townWall 炸（加拉塔＋君士坦丁堡）
 - **pitfall_ui-hud-relayout-traps** — 介面重排一整串的坑（無頭最窄 500、rAF 背景停、innerHTML 重畫吃 click、帆雙層抵銷、?cmd 讀太早、固定風偏一邊、拿掉文字前先想用途）
 - **pitfall_water-flood-traps** — 船邊水花與進水粒子的坑（白沫池滿、船頭浪被蓋、照樣抽亂數、設定檔汙染縮圖、粒子進水少的原因、自由液面）
 - **pitfall_window-keydown-capture** — 同掛 window 的 keydown：stopPropagation 擋不住；data-k 圓鈕不要再掛 onclick

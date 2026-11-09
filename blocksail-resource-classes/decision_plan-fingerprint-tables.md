@@ -3,10 +3,10 @@ id: decision_plan-fingerprint-tables
 topic: blocksail-resource-classes
 title: 規劃指紋只算表裡規劃讀的那幾格（#tables）
 type: decision
-status: active
+status: superseded
 created_at: 2026-10-26
 created_by: kotoko
-links: []
+links: [blocksail-resource-classes/decision_plan-fingerprint-v2]
 related_docs: []
 ---
 
