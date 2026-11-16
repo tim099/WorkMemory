@@ -25,6 +25,7 @@
 - **pitfall_low-volume-goods-pile** — 低量加工品會在做它的城一直堆：refMin 墊底＋PROD_MKT 賠著做
 - **pitfall_new-consumer-auto-build** — 加新的「有人吃」之前：上游值不看量、無上限的值往上游亂傳、缺貨訊號只記一道、整串建築順序會變（TASK-0976）
 - **pitfall_new-good-needs-start-row** — 新貨物不會自己長出來：開場特產列＋消費端
+- **pitfall_opening-list-per-building-eval** — 開局清單一座一座估值：座數多時第 2 天卡幾分鐘
 - **pitfall_reverse-control-new-tables** — 新表的反向對照要刪鍵；main 的 b.cost 被註解吃掉
 - **pitfall_townbuild-shared-by-gen-farms** — townBuild 開場農莊也在走：改它要比六座城規劃雜湊
 - **pitfall_upidle-idle-cap-hides-input-value** — 缺料停工的建築照滿產算 ⇒ 值傳不到缺的料（AUTO.upIdle）

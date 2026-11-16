@@ -13,6 +13,7 @@
 ## knowhow
 - **knowhow_cottage-workshop-1108** — 家庭小作坊：失業緩衝的做法與數字（TASK-1108）
 - **knowhow_nation-fund-1055** — 國庫十倍、缺錢補貼、國家出崗位的讀數
+- **knowhow_venice-dominates-idle** — 全世界的失業讀數被威尼斯一座城主宰
 
 ## pitfall
 - **pitfall_auto-claim-pending** — 自動建築連挑、服務建築：要扣掉還沒生效的那一份
