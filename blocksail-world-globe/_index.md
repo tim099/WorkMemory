@@ -30,4 +30,5 @@
 - **pitfall_venice-lagoon-pocket** — 威尼斯：屋頂台地、潟湖假深坑被挑成入口點（淺區 shoal）、索引照位置拼接
 
 ## pointer
+- **pointer_atlantic-africa-cargo-1287** — 西非到好望角的貨物實裝與港鎮驗收
 - **pointer_coast-fill-relief** — 補陸地（coast fill: 1）＋局部等高線表：在哪、怎麼畫、坑
