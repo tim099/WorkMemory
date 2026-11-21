@@ -8,6 +8,7 @@
 - **decision_cargo-fixed-plus-stone** — 載重 ＝ 固定壓艙＋可換壓艙、壓艙物 1 噸精度、admin.py disp
 - **decision_csm-split-fixed-length** — 分段陰影的分界不再照比例縮放：長度照公尺數、從 z0 起算
 - **decision_gunner-ammo-by-aim-zone** — 砲長照瞄準位置挑彈＋艦長指揮砲長
+- **decision_hard_batten_sail_v1_and_v2** — 硬骨帆（meta battens）v1 軟彈簧現況與 TASK-1320 實體竹篾桿方向
 - **decision_helm-two-layer** — 艦長開船兩層：艦長只給期望航速、航速調節挑帆與俥鐘
 - **decision_keymap-system** — 鍵位系統（66_keys.js）：動作表＋三個模式＋三層預設
 - **decision_mixed-material-gun-hp** — 混合材質（厚度乘數＋線性混合、matMap）與砲血量公式
@@ -42,7 +43,9 @@
 - **knowhow_sculpt-regen-sync-models** — 重跑雕刻產生程式後同步：已拆成模型的格子別補回去（只刻／精確濾）
 - **knowhow_shadow-2026-10-21** — 陰影現況：單張預設、分段貼合畫面、畫質頁細項、樹的邊界
 - **knowhow_sinkflood-cost** — 沉船進水給人看：花費跟水量走、同時最多 2 艘、斷船那一截拿掉
+- **knowhow_stepped-transom-deco-zero-overlap** — 階梯狀船殼裝飾牌額零重疊貼合法（沙船實例）
 - **knowhow_trailer-probe-survey-frames** — 宣傳片逐格讀狀態、定期檢查一幀幾 ms 的量法
+- **knowhow_tungning-batten-furl-alignment** — 東寧實體竹篾：全收也要量帆列到桿距
 - **knowhow_turret-layer-pitfalls** — 砲塔層會咬人的幾格（開放砲盾要平台、砲班黏著砲、彈藥箱連鎖、框只包砲塔）
 
 ## pitfall
@@ -89,7 +92,10 @@
 - **pitfall_stutter-measurement-traps** — 量卡頓的三個假象：拿掉上限、取樣器開始、城鎮模式的海域窗不跟鏡頭
 - **pitfall_taskkill-chrome-too-broad** — 停無頭 Chrome 不要照程式名殺 —— 照 profile 路徑篩
 - **pitfall_town-skeleton-kit-wall-crash** — 城鎮骨架模型組建了晚到的城的牆 ⇒ townWall 炸（加拉塔＋君士坦丁堡）
+- **pitfall_tungning-deco-voxel-nameboard** — 東寧字牌共面與艏飾逐格破壞：看近景、驗裝飾開關
 - **pitfall_ui-hud-relayout-traps** — 介面重排一整串的坑（無頭最窄 500、rAF 背景停、innerHTML 重畫吃 click、帆雙層抵銷、?cmd 讀太早、固定風偏一邊、拿掉文字前先想用途）
+- **pitfall_unarmed-shipcheck-and-oar-trim** — 無砲商船彈藥庫誤報、小艇架 footcheck 與單側推力自動壓舵（tartane／gondola）
+- **pitfall_vxk_overwrite_drops_cellruns** — 手動覆蓋 _cache/.vxk 後須補跑 metasync＋ancbake＋showlod
 - **pitfall_water-flood-traps** — 船邊水花與進水粒子的坑（白沫池滿、船頭浪被蓋、照樣抽亂數、設定檔汙染縮圖、粒子進水少的原因、自由液面）
 - **pitfall_window-keydown-capture** — 同掛 window 的 keydown：stopPropagation 擋不住；data-k 圓鈕不要再掛 onclick
 - **pitfall_worktree-crlf-build** — Blockside 新 worktree 是 CRLF：game.json 內嵌進成品 ⇒ 同一個 HEAD 建出不同的 index.html  ↔ constitution-broadside/decision_blockside-coding-scope
