@@ -10,6 +10,7 @@
 - **knowhow_navmesh-block-reuse** — 導航網一塊一塊照用、城鎮規劃指紋只看碰到的、管線先後
 - **knowhow_river-bank-ramp** — 河岸鋸齒是挖河丟掉的：改照離岸距離畫斜坡
 - **knowhow_sail-entry-chunk-probes-1195** — 進航海與海圖塊的量法（Worker 量測版、階段時間點、對照組的坑）
+- **knowhow_soil-grid-warn-ack-coast-gap** — 土壤全球格子、自檢確認不修、OSM 海岸後沿岸補片缺口（2026-11-22）
 - **knowhow_water-mask-probe** — 遮罩與水體的量法：探針分類、湖整塊被跳過、三種水三條規則
 
 ## pitfall
