@@ -2,6 +2,9 @@
 
 > 機械生成（work_memory.py index）— 手改會被覆寫。事實源 = 各 fragment 檔。
 
+## decision
+- **decision_mines-no-year-filter** — 特產不看發現年份：查得到地點的礦一律畫
+
 ## pitfall
 - **pitfall_africa-three-traps** — 抽一區分區必撞的三件事（非洲 TASK-1273）
 - **pitfall_exclude-countries** — 足跡跨到別張的國家：exclude_countries＋repair --admin

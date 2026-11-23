@@ -10,6 +10,7 @@
 - **decision_producers-table** — 配方與生產者兩層：BSW.PRODUCERS 一張效率表
 - **decision_rich-eat-order-variety** — TASK-1166 吃飯：錢多的那一層先買（richFirst）、花樣湊不滿就讓回來（varietyFill）
 - **decision_school-hospital-levels-1064** — 學校、醫院、捐獻、教育與健康水平怎麼定的（TASK-1064）
+- **decision_town-crops-by-district** — 規劃不讀物種：作物照城區的作物名單（TASK-1327）
 
 ## knowhow
 - **knowhow_add-a-crop-good** — 加一種作物貨（薑）：land.species、奢侈品權重、會被碰紅的兩支檢查、田的植株
@@ -27,6 +28,7 @@
 - **pitfall_new-good-needs-start-row** — 新貨物不會自己長出來：開場特產列＋消費端
 - **pitfall_opening-list-per-building-eval** — 開局清單一座一座估值：座數多時第 2 天卡幾分鐘
 - **pitfall_reverse-control-new-tables** — 新表的反向對照要刪鍵；main 的 b.cost 被註解吃掉
+- **pitfall_town-crops-1327-pitfalls** — 城區作物名單那次撞到的：⑬ 輪替、手拉路與城區種子、開場檔差量
 - **pitfall_townbuild-shared-by-gen-farms** — townBuild 開場農莊也在走：改它要比六座城規劃雜湊
 - **pitfall_upidle-idle-cap-hides-input-value** — 缺料停工的建築照滿產算 ⇒ 值傳不到缺的料（AUTO.upIdle）
 
