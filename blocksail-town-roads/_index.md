@@ -17,6 +17,7 @@
 - **pitfall_grid-alignment-noise** — 量路面要用遊戲那一套格子（海域原點 0.25°、4 m、三角形內插）
 - **pitfall_hand-link-on-generated-endpoint** — 手拉的路不要接在生成器挑出來的路端（主路終點照適地挑，換土壤就會動）
 - **pitfall_lot-bank-overrides-road-z** — 地塊的邊坡最後套：地塊旁邊幾公尺的路面不照規劃的 z
+- **pitfall_mombasa-1666-terrain-districts** — 蒙巴薩 cpass<0.3 零主路與 town_districts 換行雙鍵坑
 - **pitfall_narrow-road-grid-and-4m-cells** — 窄路網格碎掉、4 m 格的轉角、worktree 的換行雜訊（2026-10-23）
 - **pitfall_need-before-terrain** — 取地形前沒 W.need ⇒ 量到粗略層（和平港假埋 13 m）
 - **pitfall_snapgates-shared-vertex-dedup** — snapGates 的 nX 穿牆頂點未去重會誤計兩次而跳過門洞對齊

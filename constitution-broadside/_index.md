@@ -43,6 +43,7 @@
 - **knowhow_sculpt-regen-sync-models** — 重跑雕刻產生程式後同步：已拆成模型的格子別補回去（只刻／精確濾）
 - **knowhow_shadow-2026-10-21** — 陰影現況：單張預設、分段貼合畫面、畫質頁細項、樹的邊界
 - **knowhow_shipcheck-floatcheck** — shipcheck floatCheck：體素浮空自檢與繩索垂吊豁免
+- **knowhow_ships-cfg-split-and-merge-driver** — Blockside ships_cfg.js 外掛拆分與 Blocksail ship_cache 雙指紋快取
 - **knowhow_sinkflood-cost** — 沉船進水給人看：花費跟水量走、同時最多 2 艘、斷船那一截拿掉
 - **knowhow_stepped-transom-deco-zero-overlap** — 階梯狀船殼裝飾牌額零重疊貼合法（沙船實例）
 - **knowhow_trailer-probe-survey-frames** — 宣傳片逐格讀狀態、定期檢查一幀幾 ms 的量法
