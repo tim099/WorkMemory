@@ -8,8 +8,10 @@
 - **knowhow_globe-town-plan-source-probe** — 地球儀上看城鎮規劃從哪裡拿、怎麼計時
 - **knowhow_mode-switch-dock** — 遊戲裡換玩法、停靠出航（TASK-0867）的拍板、坑與量法
 - **knowhow_navmesh-block-reuse** — 導航網一塊一塊照用、城鎮規劃指紋只看碰到的、管線先後
+- **knowhow_remote-unit-bake-and-districts-order** — town_bake 遠城區分開烘與 districts 須放最後一欄
 - **knowhow_river-bank-ramp** — 河岸鋸齒是挖河丟掉的：改照離岸距離畫斜坡
 - **knowhow_sail-entry-chunk-probes-1195** — 進航海與海圖塊的量法（Worker 量測版、階段時間點、對照組的坑）
+- **knowhow_seam8-edit-pkl-tools** — 不重抽、直接改底稿的環：coast_edit／seam_scan／seg_join
 - **knowhow_soil-grid-warn-ack-coast-gap** — 土壤全球格子、自檢確認不修、OSM 海岸後沿岸補片缺口（2026-11-22）
 - **knowhow_water-mask-probe** — 遮罩與水體的量法：探針分類、湖整塊被跳過、三種水三條規則
 
@@ -28,9 +30,15 @@
 - **pitfall_new-town-port-1383** — 新城港的坑：新勢力、等深線表重排、阿拉伯沒穀物、作物名單改規劃
 - **pitfall_parallel-region-claim** — 同一片海域兩個人同時做：開工前看 main 與看板，撞了以有單有出處的為準
 - **pitfall_route-water-in-fingerprints** — route.js、water.js 在烘焙指紋裡：玩家行為放 globe.html，尋路圖缺邊補法
+- **pitfall_seam8-measure-pitfalls** — 接縫第八輪的量法坑（畫圖裁切、cp950、量哪些邊、最粗層變動）
+- **pitfall_senate-commit-timeout-blocksail-hook** — senate commit 120 秒上限撞 Blocksail 掛鉤 ⇒ 改 git commit 背景跑
 - **pitfall_terrain-window-dependence** — terrain.js 框大框小會變（REACH 外的最近島嶼）—— 一塊單獨算＝整片一起算要量
 - **pitfall_town-hash-baseline** — 重抽後比城鎮雜湊：基準要在同一個 commit 量（main 會被別人推走）
 - **pitfall_venice-lagoon-pocket** — 威尼斯：屋頂台地、潟湖假深坑被挑成入口點（淺區 shoal）、索引照位置拼接
+- **pitfall_wrapup-1303-202611281336** — 收工紀錄 TASK-1303：《Blocksail》地形：全球海岸線照台灣的做法（OSM 陸地當閘門）分批重建…
+
+## state
+- **state_hooghly-sagar-route-qa-20261128** — 胡格利河口靠泊、共用庫存與長途航線驗收
 
 ## pointer
 - **pointer_atlantic-africa-cargo-1287** — 西非到好望角的貨物實裝與港鎮驗收
