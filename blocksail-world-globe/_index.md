@@ -16,6 +16,7 @@
 ## pitfall
 - **pitfall_bathy-index-splice-edits-mask** — 拼等深線索引：自己的部分還有 edits 一筆、mask 一圈
 - **pitfall_chunk-new-segment** — 海圖塊加新段：段 4 解碼讀過頭、包舊 chunks.js 的坑、快取指紋
+- **pitfall_colombo-grid-yflip-and-worktree-submodule** — 可倫坡(1391)格網Y軸方向與含子模組worktree合入要點
 - **pitfall_dateline-seam-layers** — 換日線接縫的六層與量法（切口在線上＋世界副本）
 - **pitfall_full-reextract-memory** — 整份重抽：4,899 張圖磚的資料夾、兩小時、地中海那一框將近 20 GB（機器忙會 OOM）
 - **pitfall_globe-save-ui-pitfalls** — 地球儀存讀檔與面板：同一物件比不出改動、details 收起還量得到高度、橫捲軸、進城按鍵太早
@@ -24,6 +25,7 @@
 - **pitfall_livorno-1666-shore-redo** — 利佛諾的岸照 1666 年重做：keep、--clip、還沒延伸的海底
 - **pitfall_med-fine-extraction** — 地中海細區：疊兩套等高線、窄水道被封、原始圖磚在哪
 - **pitfall_new-sea-area-set** — 新的一片海域另開一套（--set）分開抽：火山島、母岩分兩半、碎片、海洋分區
+- **pitfall_new-town-port-1383** — 新城港的坑：新勢力、等深線表重排、阿拉伯沒穀物、作物名單改規劃
 - **pitfall_parallel-region-claim** — 同一片海域兩個人同時做：開工前看 main 與看板，撞了以有單有出處的為準
 - **pitfall_route-water-in-fingerprints** — route.js、water.js 在烘焙指紋裡：玩家行為放 globe.html，尋路圖缺邊補法
 - **pitfall_terrain-window-dependence** — terrain.js 框大框小會變（REACH 外的最近島嶼）—— 一塊單獨算＝整片一起算要量

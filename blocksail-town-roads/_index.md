@@ -9,6 +9,7 @@
 ## knowhow
 - **knowhow_bank-pave-field-1335** — 河堤、海堤頂面併進路面距離場的做法與代價（TASK-1335）
 - **knowhow_deck-surfaces-folk-stairs** — 碼頭、棧橋、樓梯是地形上方的板子：鎮民照面板走、skala 上岸路補根（2026-10-26）
+- **knowhow_mountain-link-segments** — 陡山的遠城區路：分段找、斷崖段放寬坡度（TASK-1401）
 - **knowhow_road-stairs-wall-joins** — 路接地塊的樓梯、牆接建築：規則、坑、怎麼驗
 
 ## pitfall
@@ -23,3 +24,4 @@
 - **pitfall_snapgates-shared-vertex-dedup** — snapGates 的 nX 穿牆頂點未去重會誤計兩次而跳過門洞對齊
 - **pitfall_testmap-copy-chunk-id** — 複製測試圖要改每個地形塊檔裡的海域 id
 - **pitfall_use-without-model-silent-skip** — 規劃的用途挑不到模型時遊戲靜靜跳過（只有 skip 看得到）
+- **pitfall_wrapup-1401-202611271410** — 收工紀錄 TASK-1401：《Blocksail》咖啡：摩卡的高地遠城區烏代因、生咖啡豆與阿拉比卡、咖啡館的…
