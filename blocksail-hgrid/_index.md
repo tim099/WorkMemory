@@ -9,6 +9,7 @@
 - **knowhow_hglobe-sea-weather-shadow** — 地球儀近看的海、海上天氣、船燈、近景陰影（hsea／hship／hshadow）
 - **knowhow_hglobe-ui-lighting-2026-11-30** — hglobe 時鐘面板、日照與月光、UI 模式框架與遊戲擺船
 - **knowhow_hgrid-water-2026-11-29** — 高度格水面層與河流到海：拍板、坑、還沒做
+- **knowhow_hship-snapshot-nav-3d-buoy-2026-12-02** — 高倍速單幀快照、統一物理船、船底導航線與 3D 浮標（2026-12-02）
 - **knowhow_mask-fractop** — 遮罩的幾成是水照這一帶存到的最細層（全球湖拉近不見）
 
 ## pitfall

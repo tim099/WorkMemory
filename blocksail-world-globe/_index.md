@@ -6,6 +6,8 @@
 - **knowhow_europe-island-repair** — 歐洲小島補分區土壤：environment_repair --set europe 與安全閘
 - **knowhow_globe-perf-measure** — 地球儀卡頓先量：卡的是整張重畫的點陣化，不是載入
 - **knowhow_globe-town-plan-source-probe** — 地球儀上看城鎮規劃從哪裡拿、怎麼計時
+- **knowhow_hglobe-i18n-admin-modal-2026-12-03** — 地球儀離線多語系（i18next）、後台統整彈窗與航海羅盤圖例對齊
+- **knowhow_hglobe-nav-strait-regions-alt** — 海峽繞行的定位與分區、ALT、局部重烘驗證
 - **knowhow_mode-switch-dock** — 遊戲裡換玩法、停靠出航（TASK-0867）的拍板、坑與量法
 - **knowhow_navmesh-block-reuse** — 導航網一塊一塊照用、城鎮規劃指紋只看碰到的、管線先後
 - **knowhow_remote-unit-bake-and-districts-order** — town_bake 遠城區分開烘與 districts 須放最後一欄
