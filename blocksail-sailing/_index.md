@@ -4,6 +4,12 @@
 
 ## decision
 - **decision_tim-1201-sailing-mode** — 航海在 Blocksail 重做、核心 C++、自動調帆為主（Tim 2026-12-01）
+- **decision_wake-world-clock-30x** — 高倍速白沫：留在海面、照世界的鐘加速最多 30 倍（不跟著船搬）
 
 ## knowhow
+- **knowhow_funnel-smoke-hsmoke** — 煙囪排煙 hsmoke：照主機出力；看不到煙先換角度
 - **knowhow_phase1-probe-and-traps** — 航海模式第一段：怎麼在藏著的窗格量、踩過的坑
+- **knowhow_real-vs-fun-speed-model** — 寫實照視風＋船體水阻、娛樂照 Blockside 真風表；水線長從體素量
+
+## pitfall
+- **pitfall_wake-cost-measure-in-browser** — 白沫成本與空隙：node 量不到浪高的成本、每秒 60 張量不到空隙

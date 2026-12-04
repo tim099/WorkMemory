@@ -11,6 +11,7 @@
 - **knowhow_hgrid-water-2026-11-29** — 高度格水面層與河流到海：拍板、坑、還沒做
 - **knowhow_hship-snapshot-nav-3d-buoy-2026-12-02** — 高倍速單幀快照、統一物理船、船底導航線與 3D 浮標（2026-12-02）
 - **knowhow_mask-fractop** — 遮罩的幾成是水照這一帶存到的最細層（全球湖拉近不見）
+- **knowhow_surface-wind-surfwind** — 船吃到的風改成海面的風：觀測海面月平均＋擾動照緯度正規化成觀測 σ
 
 ## pitfall
 - **pitfall_falls-shading** — 瀑布演出的判斷與坑（湖岸白點、fdbg、藏著的面板）
