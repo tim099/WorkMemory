@@ -10,6 +10,7 @@
 - **knowhow_funnel-smoke-hsmoke** — 煙囪排煙 hsmoke：照主機出力；看不到煙先換角度
 - **knowhow_phase1-probe-and-traps** — 航海模式第一段：怎麼在藏著的窗格量、踩過的坑
 - **knowhow_real-vs-fun-speed-model** — 寫實照視風＋船體水阻、娛樂照 Blockside 真風表；水線長從體素量
+- **knowhow_sail-hud-and-icons** — 左側航海 HUD 排版（SOG 優先／不斷行）、像素圖示與說明彈窗
 
 ## pitfall
 - **pitfall_wake-cost-measure-in-browser** — 白沫成本與空隙：node 量不到浪高的成本、每秒 60 張量不到空隙
