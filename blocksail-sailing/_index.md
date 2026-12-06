@@ -15,4 +15,5 @@
 
 ## pitfall
 - **pitfall_hchart-3d-ship-offscreen-light-and-wrap** — 波托蘭古海圖 360° 無縫覆蓋、模式保持與離屏 3D 船模同半場採光
+- **pitfall_trade-map-port-marker-endpoints** — 貿易圖的港口選取圈與陸路端點
 - **pitfall_wake-cost-measure-in-browser** — 白沫成本與空隙：node 量不到浪高的成本、每秒 60 張量不到空隙

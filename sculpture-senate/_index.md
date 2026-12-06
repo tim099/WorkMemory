@@ -18,6 +18,7 @@
 - **knowhow_rope-sag-vs-length** — 長繩的下垂量對 slack 很敏感（懸鏈線公式）
 - **knowhow_sails-tether-and-render-2026-10-11** — 帆：牽繩長度、比例、另一趟渲染、讀數基準（TASK-0503）
 - **knowhow_sea-preview** — 海面預覽（sea／work sub=sea）怎麼用、疊在哪、引用船會撞到什麼
+- **knowhow_web-studio-composed-preview** — 網頁切層與組合作品預覽
 - **knowhow_personal-works-payment-and-copy** — 個人作品的付款恢復與匯入副本 ~~[superseded]~~  ↔ sculpture-senate/knowhow_personal-works-payment-and-copy-v2
 
 ## pitfall
