@@ -8,8 +8,10 @@
 
 ## knowhow
 - **knowhow_bank-pave-field-1335** — 河堤、海堤頂面併進路面距離場的做法與代價（TASK-1335）
+- **knowhow_bridge-looks-stairs-pipeline** — 城際道路的橋：外觀、淨空、石階、併橋與重跑順序
 - **knowhow_deck-surfaces-folk-stairs** — 碼頭、棧橋、樓梯是地形上方的板子：鎮民照面板走、skala 上岸路補根（2026-10-26）
 - **knowhow_mountain-link-segments** — 陡山的遠城區路：分段找、斷崖段放寬坡度（TASK-1401）
+- **knowhow_road-raise-drawn-terrain** — 路面墊到畫出來的地表（節點服務）＋路面被蓋自檢
 - **knowhow_road-stairs-wall-joins** — 路接地塊的樓梯、牆接建築：規則、坑、怎麼驗
 
 ## pitfall
