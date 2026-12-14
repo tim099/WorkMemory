@@ -5,6 +5,7 @@
 ## knowhow
 - **knowhow_fleet-capped-by-yard-materials** — 船隊規模卡在船廠缺料；倉儲加大經作坊換配方擠掉帆布
 - **knowhow_ship-guns-weight-cargoT** — 船上的砲：Blockside 載重已經含滿配的砲
+- **knowhow_ship-type-and-bilge** — 船型與船名對照、艙底梯驗收
 - **knowhow_shiprise-townrise-minimax-and-yard-hull** — shipRise/townRise: yard-hull split and 26-connected Minimax
 
 ## pitfall
