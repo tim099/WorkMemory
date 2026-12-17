@@ -3,11 +3,13 @@
 > 機械生成（work_memory.py index）— 手改會被覆寫。事實源 = 各 fragment 檔。
 
 ## decision
+- **decision_blockyard-independence-and-trim** — Blockyard 獨立（shared／vendor）與縱傾照重心浮心
 - **decision_save-editor-game-edition** — 存檔兩種同格式、一城一資料夾、分區存；Build／Editor 旗標與城鎮建造權限表
 
 ## knowhow
 - **knowhow_auto-build-bottleneck-1252** — 自動建築擴建卡在哪、一輪不設上限的讀數與效能代價（TASK-1252）
 - **knowhow_crew-single-atlas** — 船員單人原畫與三色圖集驗收
+- **knowhow_hatlas-goods-folk-split-ui** — 總圖鑑貨物與居民雙欄排版、居民換色及跨Realm測試坑
 - **knowhow_river-navigation** — 內陸水體：河開得進去要水面磨平、河口改線、要多深三件一起對（TASK-0768）
 - **knowhow_town-building-style-pipeline** — 新風格的城鎮建築怎麼產、怎麼驗（es 那一套踩過的六個坑）
 

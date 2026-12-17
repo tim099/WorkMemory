@@ -16,6 +16,7 @@
 - **knowhow_port-trade-loaded-draft** — 城鎮交易與玩家載貨吃水
 - **knowhow_real-vs-fun-speed-model** — 寫實照視風＋船體水阻、娛樂照 Blockside 真風表；水線長從體素量
 - **knowhow_sail-hud-and-icons** — 左側航海 HUD 排版（SOG 優先／不斷行）、像素圖示與說明彈窗
+- **knowhow_sail-roll-spread** — 帆捲住的原因、撐開約束與分組解算
 - **knowhow_shipbake-staged-fp** — 演出船烘焙檔分段指紋（船殼／繩帆／路網各自對）
 
 ## pitfall

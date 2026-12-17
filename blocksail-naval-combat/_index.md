@@ -11,4 +11,5 @@
 ## pitfall
 - **pitfall_fire-sail-crew-pitfalls-1213** — 海戰的火、救火、帆著火：六個坑（AMMO、EV、帆高、閒著砲班、殘船、行內註解）
 - **pitfall_keepalive-extern-c** — KEEPALIVE 放在 extern C 外面：編得過、殼拿到 null
+- **pitfall_npc-paint-after-takeover** — NPC 塗裝開打後掉色：接管與破損兩處會查不到
 - **pitfall_rope-clip-and-crew-dye** — 近鏡繩索裁切與船員染色取樣

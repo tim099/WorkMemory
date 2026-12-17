@@ -18,10 +18,13 @@
 - **knowhow_port-gen-regen-sharding** — 港口生成：清單重跑、Build 分片、兩個快取與坑
 - **knowhow_river-lake-seascape-and-estuary** — 河湖接回 Seascape 波浪與河口封堤清除（docs/HGRID §8.38）
 - **knowhow_surface-wind-surfwind** — 船吃到的風改成海面的風：觀測海面月平均＋擾動照緯度正規化成觀測 σ
+- **knowhow_town-coords** — 城的位置怪，先查清單座標的精度
 - **knowhow_town-veg-clear** — 城鎮的植物退讓：記憶體現算、不寫磁碟
 
 ## pitfall
+- **pitfall_bake-manners** — 跑重算別卡死 Tim 的電腦，場別開太大
 - **pitfall_falls-shading** — 瀑布演出的判斷與坑（湖岸白點、fdbg、藏著的面板）
+- **pitfall_flat-spikes** — 平的海岸上幾十公尺的單格尖刺
 - **pitfall_float32-anchor-speckle** — 遠處一粒一粒的白點先懷疑 float32 錨點（hsea 12-06）
 - **pitfall_game-mode-ship-surface-frozen** — 遊戲模式船浮在舊水面：時鐘停著核心不走步
 - **pitfall_gen-layer-swap-others** — 換生成層會蓋掉別人後來重跑的那一份；港口重跑後連線要重接
@@ -30,3 +33,4 @@
 - **pitfall_hglobe-url-params-swallowed** — hglobe.html 網址參數接在行尾註解後面就沒跑；battle.html 指紋換了格式
 - **pitfall_legacy-header-fingerprints** — 舊版程式加註解前先分：指紋去註解算的才加
 - **pitfall_town-nightlight-zoom-jank** — 縮放卡頓：夜燈 key 帶 ex、內容清單每張重排（htown_content 在指紋裡別改）
+- **pitfall_view-terrain** — 生成器量的地面不是玩家看到的地面
